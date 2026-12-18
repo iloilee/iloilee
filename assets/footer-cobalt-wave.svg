@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="72" viewBox="0 0 850 72">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#080A12"/>
+      <stop offset="50%" stop-color="#0D111D"/>
+      <stop offset="100%" stop-color="#080A12"/>
+    </linearGradient>
+    <linearGradient id="fWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.32"/>
+    </linearGradient>
+    <clipPath id="fClip">
+      <rect width="850" height="72" rx="10"/>
+    </clipPath>
+  </defs>
+  <style>
+    .ftext {
+      font-family: ui-monospace, 'Cascadia Code', Consolas, monospace;
+      font-size: 12px;
+      fill: #94A3B8;
+      letter-spacing: 0.5px;
+    }
+    @keyframes fFlow {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-425px); }
+    }
+    .fwave-track { animation: fFlow 10s linear infinite; }
+  </style>
+  <g clip-path="url(#fClip)">
+    <rect width="850" height="72" fill="url(#fBg)"/>
+    <g class="fwave-track">
+      <path d="M0,36 C140,18 285,54 425,36 C565,18 710,54 850,36 C990,18 1135,54 1275,36 L1275,72 L0,72 Z" fill="url(#fWave)"/>
+    </g>
+    <text x="425" y="42" text-anchor="middle" class="ftext">Le Huu Loi · iloilee.xyz</text>
+  </g>
+  <rect x="0.5" y="0.5" width="849" height="71" rx="10" fill="none" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1"/>
+</svg>
