@@ -84,7 +84,3 @@
 | [**Axeron Sport**](https://axeronsport.xyz) | Full-stack sportswear e-commerce & Admin Panel |
 
 </details>
-
-<p align="center">
-  <img src="./assets/footer-cobalt-wave.svg" alt="Cobalt Aura Footer" width="100%" />
-</p>
